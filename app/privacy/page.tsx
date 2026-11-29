@@ -8,6 +8,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://plano-commercialroofing.com/privacy',
   },
+  // legal pages: noindex, follow (kc 11-29)
+  robots: { index: false, follow: true },
 }
 
 export default function Privacy() {

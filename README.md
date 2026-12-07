@@ -1,5 +1,8 @@
 # plano-commercialroofing.com
 
+> **2026-12-06: converted from Next.js to static HTML** (fleet standard; PipeTraunch batch_23_nextjs). The repo root is the `next build` static export, served by Vercel as plain files (vercel.json: no framework/build). The Next.js source is in git history: last Next.js commit = `03c0d5a`. Edit the HTML directly from now on; anything below about Next.js/npm is historical.
+
+
 > **2026-11-27: the lead form was removed; this is now a calls-only site.** Any mention of a lead/contact/callback form, a Formspree endpoint, `HeroLeadForm` or `FORM_*` settings further down is historical.
 
 Commercial roofing contractor site for Plano, TX and the Dallas-Fort Worth

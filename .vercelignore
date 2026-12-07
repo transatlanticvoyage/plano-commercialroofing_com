@@ -1,0 +1,7 @@
+# never deploy tooling / notes
+_tools
+README.md
+.local_note_*
+.DS_Store
+node_modules
+.github
